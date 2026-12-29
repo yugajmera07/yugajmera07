@@ -4,7 +4,7 @@ Computer Engineering student at **L.D. College of Engineering (LDCE), Ahmedabad*
 
 I build modern web applications, interactive 3D websites, and practical software across **React, Next.js, TypeScript, Three.js, .NET, Android, and IoT** — and I'm open to **internships, part-time roles, and remote freelance projects worldwide**.
 
-**[Visit My Portfolio](https://yug-ajmera-portfolio.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/yug-ajmera-590144437) · [Instagram](https://www.instagram.com/yug.ajmera07/) · [Email](mailto:ajmerayug07@gmail.com)
+**[Visit My Portfolio](https://yug-ajmera-portfolio.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/yugajmera07) · [Instagram](https://www.instagram.com/yug.ajmera07/) · [Email](mailto:ajmerayug07@gmail.com)
 
 ---
 
