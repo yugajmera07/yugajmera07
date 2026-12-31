@@ -4,7 +4,7 @@ Computer Engineering student at **L.D. College of Engineering (LDCE), Ahmedabad*
 
 I build modern web applications, interactive 3D websites, and practical software across **React, Next.js, TypeScript, Three.js, .NET, Android, and IoT** — and I'm open to **internships, part-time roles, and remote freelance projects worldwide**.
 
-**[Visit My Portfolio](https://yugajmera.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/yugajmera07) · [Instagram](https://www.instagram.com/yug.ajmera07/) · [Email](mailto:ajmerayug07@gmail.com)
+**[Visit My Portfolio](https://yugajmera.vercel.app/)** · [LinkedIn](https://www.linkedin.com/in/yugajmera07) · [Instagram](https://www.instagram.com/yug.ajmera07/) · [Dev.to](https://dev.to/yugajmera07) · [Email](mailto:ajmerayug07@gmail.com)
 
 ---
 
@@ -14,6 +14,7 @@ I build modern web applications, interactive 3D websites, and practical software
 |---|---|---|---|
 | **FinTrack** | Student finance tracker & Udhaari ledger | Live Website | [fin-track-bice-eight.vercel.app](https://fin-track-bice-eight.vercel.app/?demo=true) |
 | **V Mania — PS5 Rental** | Full-stack rental platform (Customer, Provider & Admin portals) | Ready · Demo Deployment | [vmania-demo.vercel.app](https://vmania-demo.vercel.app) |
+| **Crewline** | Employee workflow & asset management web app (React rebuild of VB.NET WinForms) | Ready · Demo Deployment | [crewline-plum.vercel.app](https://crewline-plum.vercel.app/) |
 | **Hearthline Table** | Vegetarian fine-dining website & 3D plate | Self-Initiated Demo | [hearthline-table.vercel.app](https://hearthline-table.vercel.app/) |
 | **AnvilGrid Fabrication** | Industrial engineering catalogue & 3D vessel | Self-Initiated Demo | [anvilgrid-fabrication.vercel.app](https://anvilgrid-fabrication.vercel.app/) |
 | **Cinderbean Roasters** | Artisan café menu & 3D coffee cup | Self-Initiated Demo | [cinderbean-roasters.vercel.app](https://cinderbean-roasters.vercel.app/) |
@@ -22,8 +23,10 @@ I build modern web applications, interactive 3D websites, and practical software
 
 > *The 5 industry demo sites are self-initiated portfolio concepts (not past client work), built to showcase UI, motion, and lightweight 3D craft as I start freelancing.*
 
+---
+
 ### End-Semester Projects
-- **Corporate Employee Workflow Management System** (`.NET Windows Forms` · VB.NET, C#, Visual Studio, SQL Server / LocalDB)
+- **Corporate Employee Workflow Management System** (`.NET Windows Forms` · VB.NET, C#, Visual Studio, SQL Server / LocalDB) — *Early-2026 desktop app built during my .NET internship, later rebuilt and upgraded into the live React web app **[Crewline](https://crewline-plum.vercel.app/)** with RBAC (`Admin` · `HR` · `Manager`), live Recharts analytics, `Ctrl+K` command palette, audit log, JSON backup/restore, and 7 audited logic bugs fixed (offboarding guards, stock over-allocation, leave overlaps & same-day fix, deadline validation, and normalized duplicates).*
 - **IoT Health Monitoring System** (`ESP32` · MAX30102, LM35, Arduino IDE, Google Firebase)
 
 ---
@@ -43,7 +46,7 @@ I build modern web applications, interactive 3D websites, and practical software
 ---
 
 ### Tech Stack
-- **Web & 3D:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, React Router, Three.js / React Three Fiber, Motion, GSAP, Lenis
+- **Web & 3D:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, Vite, React Router, Three.js / React Three Fiber, Framer Motion, Recharts, GSAP, Lenis
 - **Backend & Databases:** PostgreSQL, Prisma, Firebase, ASP.NET MVC / Web Forms, ADO.NET, REST APIs, SQL Server, LocalDB, SQLite
 - **Languages & Tools:** Python, Java, C, C++, C#, VB.NET, SQL, Android Studio, Visual Studio, Git / GitHub, Vercel, ESP32 / NodeMCU
 
